@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Helpdesq.Api/Helpdesq.Api.csproj" />
+    <Project Path="src/Helpdesq.Contracts/Helpdesq.Contracts.csproj" />
+    <Project Path="src/Helpdesq.Web/Helpdesq.Web.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Helpdesq.Tests/Helpdesq.Tests.csproj" />
+  </Folder>
+</Solution>
